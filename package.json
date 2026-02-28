@@ -1,0 +1,17 @@
+{
+  "name": "react-smart-permission",
+  "version": "1.0.0",
+  "description": "Lightweight RBAC permission library for React",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "keywords": ["react", "rbac", "permission", "authorization"],
+  "license": "MIT"
+}
