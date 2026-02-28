@@ -5,13 +5,28 @@
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts"
   },
   "peerDependencies": {
     "react": ">=18"
   },
-  "keywords": ["react", "rbac", "permission", "authorization"],
-  "license": "MIT"
+  "keywords": [
+    "react",
+    "rbac",
+    "permission",
+    "authorization"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MohamedJamal1575/react-smart-permission.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MohamedJamal1575/react-smart-permission/issues"
+  },
+  "homepage": "https://github.com/MohamedJamal1575/react-smart-permission#readme"
 }
